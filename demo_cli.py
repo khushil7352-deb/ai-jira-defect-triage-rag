@@ -24,4 +24,4 @@ for ticket in test_tickets:
     print("=" * 70)
     print(f"NEW JIRA BUG : {ticket}")
     print(f"ROUTED TEAM  : {team} ({conf:.1f}% confidence) | PRIORITY: {prio}")
-    print(f"SIMILAR FIX  : {best_match['recommended_fix']} (Similarity: {scores[0][0]:.2f})")
+    print(f"SIMILAR FIX  : {best_match['resolution']} (Similarity: {scores[0][0]:.2f})")
